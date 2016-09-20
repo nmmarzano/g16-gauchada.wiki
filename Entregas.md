@@ -1,1 +1,1 @@
-* Entrega 1: Entrevista + SRS + Cuestionario
+* Entrega 1: Entrevista + [SRS](https://docs.google.com/document/d/1P8jFMv_aa_zFXpfxYjFSLnmbGonBBhO85uwdlsJVXjc/edit?usp=sharing) + [Cuestionario](https://docs.google.com/document/d/1XmPSy3gszEl-kHC9Vlynf6sgIZ-I7OAsBf1ZV10G2Pk/edit?usp=sharing)
