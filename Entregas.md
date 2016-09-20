@@ -1,1 +1,1 @@
-* Entrega 1: Entrevista + [SRS](https://docs.google.com/document/d/1P8jFMv_aa_zFXpfxYjFSLnmbGonBBhO85uwdlsJVXjc/edit?usp=sharing) + [Cuestionario](https://docs.google.com/document/d/1XmPSy3gszEl-kHC9Vlynf6sgIZ-I7OAsBf1ZV10G2Pk/edit?usp=sharing)
+* Entrega 1: [Entrevista](https://drive.google.com/open?id=1B1f-YQpWTwfedY-NYBTHQZWV0yfibWliqS1-PdYdFnU) + [SRS](https://docs.google.com/document/d/1P8jFMv_aa_zFXpfxYjFSLnmbGonBBhO85uwdlsJVXjc/edit?usp=sharing) + [Cuestionario](https://docs.google.com/document/d/1XmPSy3gszEl-kHC9Vlynf6sgIZ-I7OAsBf1ZV10G2Pk/edit?usp=sharing)
